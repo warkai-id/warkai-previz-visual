@@ -27,6 +27,8 @@ npm run build
 
 ## Workflow
 
+Untuk koordinasi dengan agent render, ikuti [aturan handoff JSON ke video previz](docs/PREVIZ_HANDOFF.md).
+
 1. Buka demo atau import `examples/quiet-signal.json`. Video referensi dipilih dari komputer dan tetap lokal.
 2. Tambahkan pill, mannequin, kubus, bola, kursi, bangku, pilar, orbital, atau GLB mandiri.
 3. Pilih objek di Scene Explorer. Atur skala, warna, posisi dasar dan arah hadap.
