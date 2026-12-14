@@ -8,8 +8,10 @@
     "dev": "vite --host 127.0.0.1 --port 4317 --strictPort",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4317 --strictPort",
-    "test": "node --test src/model.test.js",
+    "test": "node --test src/model.test.js src/handoff.test.js src/handoff-io.test.js",
     "validate": "node scripts/validate-project.mjs",
+    "validate:handoff": "node scripts/validate-handoff.mjs",
+    "render:handoff": "node scripts/render-handoff.mjs",
     "test:render": "node --test scripts/render-api.test.mjs"
   },
   "dependencies": {

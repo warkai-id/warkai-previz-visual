@@ -49,7 +49,7 @@ npm run build
 
 Durasi shot minimal satu frame dan maksimal 60 detik, sampai 120 shot/30 menit. Untuk batas per 0,1 detik gunakan **30 fps**. Contoh 0,9 detik = 27 frame pada 30 fps; pada 25 fps nilainya 22,5 frame dan ditolak agar timing tidak diam-diam bergeser.
 
-Lihat [schema dan pemetaan waktu](docs/PROJECT_FORMAT.md), [hasil pengujian](docs/QC.md), dan [checkpoint kerja](docs/CHECKPOINT.md).
+Lihat [schema dan pemetaan waktu](docs/PROJECT_FORMAT.md), [reusable handoff engine](docs/HANDOFF_ENGINE.md), [hasil pengujian](docs/QC.md), [checkpoint kerja](docs/CHECKPOINT.md), dan [checkpoint handoff sync](docs/CHECKPOINT_HANDOFF_SYNC.md).
 
 ## Batas versi 0.1
 

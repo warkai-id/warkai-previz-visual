@@ -1,0 +1,92 @@
+{
+  "app": "pill-previs",
+  "version": 2,
+  "name": "Synthetic One-Take Courtyard Sprint (18s 9:16)",
+  "scene": {
+    "sceneId": "synthetic_courtyard_sprint",
+    "props": [
+      { "id": "p_ground", "type": "slab", "flushGround": true, "color": "#9ca690", "x": 0, "y": 0, "z": 0, "w": 6.4, "h": 0.02, "d": 12.0 },
+      { "id": "p_gate_start", "type": "slab", "color": "#f4f4f0", "x": 0, "y": 0.006, "z": -3.0, "w": 2.6, "h": 0.012, "d": 0.12 },
+      { "id": "p_gate_end", "type": "slab", "color": "#ffffff", "x": 0, "y": 0.006, "z": 3.0, "w": 2.6, "h": 0.012, "d": 0.14 },
+      { "id": "p_rail_l", "type": "slab", "color": "#7b6855", "x": -1.9, "y": 0.45, "z": 0, "w": 0.12, "h": 0.9, "d": 9.0 },
+      { "id": "p_rail_r", "type": "slab", "color": "#7b6855", "x": 1.9, "y": 0.45, "z": 0, "w": 0.12, "h": 0.9, "d": 9.0 },
+      { "id": "p_beacon", "type": "cylinder", "color": "#4b7447", "x": 1.35, "y": 0, "z": 4.4, "r": 0.24, "h": 2.0 }
+    ],
+    "actors": [
+      {
+        "id": "runner_1",
+        "name": "Runner 1",
+        "path": "0:-0.45,-3.0,0,0 2.5:-0.45,-3.0,0,0 8.0:-0.42,-0.8,0,0 12.0:-0.40,1.0,0,0 16.4:-0.38,3.10,0,0 18.0:-0.38,3.25,0,0"
+      },
+      {
+        "id": "runner_2",
+        "name": "Runner 2",
+        "path": "0:0.45,-3.0,0,0 2.5:0.45,-3.0,0,0 8.0:0.42,-0.9,0,0 12.0:0.40,0.95,0,0 16.4:0.38,3.10,0,0 18.0:0.38,3.25,0,0"
+      }
+    ],
+    "shots": [
+      {
+        "id": "TAKE01",
+        "name": "Single Take Follow",
+        "dur": 18,
+        "cam": {
+          "k": [
+            { "u": 0.0, "p": [0.0, 1.35, -5.2], "t": [0.0, 0.55, -2.0], "mm": 28, "rl": 0 },
+            { "u": 0.45, "p": [0.0, 1.25, -2.8], "t": [0.0, 0.55, 0.2], "mm": 28, "rl": 0 },
+            { "u": 0.67, "p": [0.0, 1.28, -0.6], "t": [0.0, 0.48, 2.2], "mm": 28, "rl": 0 },
+            { "u": 0.92, "p": [0.0, 1.48, 1.0], "t": [0.0, 0.35, 3.15], "mm": 26, "rl": 0 },
+            { "u": 1.0, "p": [0.0, 1.52, 1.15], "t": [0.0, 0.35, 3.25], "mm": 26, "rl": 0 }
+          ]
+        }
+      }
+    ]
+  },
+  "renderGuide": {
+    "revision": "R01",
+    "environment": {
+      "background": "#cfe1f2",
+      "floorColor": "#8b9684"
+    },
+    "output": {
+      "aspect": "9:16",
+      "width": 432,
+      "height": 768,
+      "fps": 30,
+      "durationSec": 18,
+      "flipHorizontalAtExport": false
+    },
+    "markers": {
+      "runner_1": {
+        "heightM": 1.15,
+        "radiusM": 0.145,
+        "flatColor": "#4f86c6",
+        "stripeColor": "#f4d35e"
+      },
+      "runner_2": {
+        "heightM": 0.75,
+        "radiusM": 0.115,
+        "flatColor": "#5aa469",
+        "stripeColor": "#f26419"
+      }
+    },
+    "propAndEffectTracks": [
+      {
+        "id": "t_ground_fx",
+        "kind": "ground_fx_envelope",
+        "actorId": "runner_1",
+        "fadeInSec": [2.5, 4.5],
+        "fadeOutSec": [16.8, 17.6],
+        "groundStrips": {
+          "xM": [-1.25, 1.25],
+          "countPerSide": 12,
+          "zFirstM": -2.8,
+          "spacingM": 0.5,
+          "color": "#ffd27a",
+          "accentColor": "#ff9e5e"
+        },
+        "particles": { "color": "#ffe6b3", "count": 18 },
+        "washLight": { "color": "#ffae57", "maxIntensity": 2.6, "offsetXYZm": [0, 0.25, 0.2] }
+      }
+    ]
+  }
+}

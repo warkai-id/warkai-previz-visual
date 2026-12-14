@@ -1,0 +1,124 @@
+{
+  "app": "pill-previs",
+  "version": 2,
+  "name": "Synthetic Multi-Cut Studio Turntable (24s 9:16)",
+  "scene": {
+    "sceneId": "synthetic_studio_turntable",
+    "props": [
+      { "id": "p_wall_back", "type": "slab", "color": "#2f3744", "x": 0, "y": 1.4, "z": -2.6, "w": 6.0, "h": 2.8, "d": 0.16 },
+      { "id": "p_pedestal", "type": "slab", "color": "#7b6855", "x": 0.0, "y": 0.35, "z": 0.0, "w": 1.0, "h": 0.70, "d": 0.70 },
+      { "id": "p_orb", "type": "sphere", "color": "#2f6e96", "x": 0.0, "y": 0.86, "z": 0.0, "r": 0.14 },
+      { "id": "p_lamp", "type": "cylinder", "color": "#cfd6df", "x": 0.44, "y": 0.86, "z": 0.0, "r": 0.03, "h": 0.16 }
+    ],
+    "actors": [
+      {
+        "id": "actor_1",
+        "name": "Actor 1",
+        "path": "0:-0.95,-0.55,0,0 5:-0.95,-0.55,0,0 11:-0.25,-0.75,0,0 17:0.48,-0.45,0,0 24:0.48,-0.45,0,0"
+      },
+      {
+        "id": "actor_2",
+        "name": "Actor 2",
+        "path": "0:0.65,0.55,0,0 11:0.65,0.55,0,0 17:0.55,0.48,0,0 24:0.55,0.48,0,0"
+      }
+    ],
+    "shots": [
+      {
+        "id": "S01",
+        "name": "Wide Establishing",
+        "dur": 5,
+        "cam": {
+          "k": [
+            { "u": 0, "p": [-0.15, 1.20, 2.55], "t": [0.0, 0.80, 0.0], "mm": 35, "rl": 0 },
+            { "u": 1, "p": [-0.05, 1.18, 2.40], "t": [0.0, 0.80, 0.0], "mm": 35, "rl": 0 }
+          ]
+        }
+      },
+      {
+        "id": "S02",
+        "name": "Blocking Cross",
+        "dur": 6,
+        "cam": {
+          "k": [
+            { "u": 0, "p": [0.40, 1.12, 2.05], "t": [-0.05, 0.85, -0.35], "mm": 38, "rl": 0 },
+            { "u": 1, "p": [0.15, 1.10, 1.90], "t": [0.05, 0.85, -0.35], "mm": 38, "rl": 0 }
+          ]
+        }
+      },
+      {
+        "id": "S03",
+        "name": "Turntable Detail",
+        "dur": 6,
+        "cam": {
+          "k": [
+            { "u": 0, "p": [-0.05, 0.96, 1.25], "t": [0.05, 0.86, 0.0], "mm": 50, "rl": 0 },
+            { "u": 1, "p": [-0.05, 0.96, 1.25], "t": [0.05, 0.86, 0.0], "mm": 50, "rl": 0 }
+          ]
+        }
+      },
+      {
+        "id": "S04",
+        "name": "Closing Hold",
+        "dur": 7,
+        "cam": {
+          "k": [
+            { "u": 0, "p": [-0.12, 1.02, 1.48], "t": [0.02, 0.86, 0.0], "mm": 45, "rl": 0 },
+            { "u": 0.6, "p": [-0.04, 0.98, 1.32], "t": [0.0, 0.86, 0.0], "mm": 48, "rl": 0 },
+            { "u": 1, "p": [-0.02, 0.98, 1.28], "t": [0.0, 0.86, 0.0], "mm": 50, "rl": 0 }
+          ]
+        }
+      }
+    ]
+  },
+  "renderGuide": {
+    "revision": "R01",
+    "environment": {
+      "background": "#181d26",
+      "floorColor": "#2d333d"
+    },
+    "output": {
+      "aspect": "9:16",
+      "width": 432,
+      "height": 768,
+      "fps": 30,
+      "durationSec": 24,
+      "flipHorizontalAtExport": true
+    },
+    "markers": {
+      "actor_1": {
+        "heightM": 1.20,
+        "radiusM": 0.15,
+        "flatColor": "#4f86c6",
+        "stripeColor": "#f4d35e"
+      },
+      "actor_2": {
+        "heightM": 0.85,
+        "radiusM": 0.125,
+        "flatColor": "#5aa469",
+        "stripeColor": "#f26419"
+      }
+    },
+    "propAndEffectTracks": [
+      {
+        "id": "t_turntable",
+        "kind": "axial_rotation",
+        "propId": "p_orb",
+        "centerXYZm": [0.0, 0.86, 0.0],
+        "baseYM": 0.70,
+        "radiusM": 0.14,
+        "color": "#2e6f95",
+        "indicator": { "color": "#e63946", "radiusM": 0.026, "localY": 0.02 },
+        "light": { "propId": "p_lamp", "centerXYZm": [0.44, 0.86, 0.0] },
+        "keys": [
+          [0.0, 3.1416],
+          [6.5, 3.1416],
+          [9.2, 0.0],
+          [14.0, 3.1416],
+          [17.0, 2.4],
+          [21.5, 0.0],
+          [24.0, 0.0]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "app": "pill-previs",
+  "version": 2,
+  "name": "Synthetic Architectural Corridor Glide (6s 16:9)",
+  "scene": {
+    "sceneId": "synthetic_corridor_glide",
+    "props": [
+      { "id": "p_floor", "type": "slab", "flushGround": true, "color": "#3d4248", "x": 0, "y": 0, "z": 18.0, "w": 16.0, "h": 0.04, "d": 46.0 },
+      { "id": "p_pillar_1", "type": "cylinder", "color": "#646d78", "x": 2.2, "y": 0, "z": 6.0, "r": 0.35, "h": 5.2 },
+      { "id": "p_pillar_2", "type": "cylinder", "color": "#7b6c5a", "x": -1.5, "y": 0, "z": 12.5, "r": 0.60, "h": 4.8 },
+      { "id": "p_arch_l", "type": "slab", "color": "#55606e", "x": -3.1, "y": 2.8, "z": 24.5, "w": 0.8, "h": 5.6, "d": 0.9 },
+      { "id": "p_arch_r", "type": "slab", "color": "#55606e", "x": 1.4, "y": 2.8, "z": 25.0, "w": 0.8, "h": 5.6, "d": 0.9 },
+      { "id": "p_plaza_far_1", "type": "cylinder", "color": "#4c6b58", "x": -2.4, "y": 0, "z": 35.0, "r": 0.55, "h": 6.0 },
+      { "id": "p_plaza_far_2", "type": "cylinder", "color": "#4c6b58", "x": 1.8, "y": 0, "z": 38.0, "r": 0.60, "h": 6.0 }
+    ],
+    "actors": [],
+    "shots": [
+      {
+        "id": "CAM01",
+        "name": "Continuous First-Person Glide",
+        "dur": 6,
+        "cam": {
+          "k": [
+            { "u": 0.0, "p": [0.0, 1.55, 0.0], "t": [0.0, 1.45, 8.0], "mm": 24, "rl": 0.0 },
+            { "u": 0.25, "p": [-0.05, 1.55, 5.8], "t": [-0.30, 1.42, 13.8], "mm": 24, "rl": -1.5 },
+            { "u": 0.55, "p": [-0.60, 1.54, 12.6], "t": [-0.95, 1.42, 21.0], "mm": 24, "rl": -3.8 },
+            { "u": 0.80, "p": [-0.88, 1.55, 18.8], "t": [-0.90, 1.44, 27.5], "mm": 24, "rl": -1.0 },
+            { "u": 1.0, "p": [-0.92, 1.55, 24.0], "t": [-0.95, 1.46, 35.0], "mm": 24, "rl": 0.0 }
+          ]
+        }
+      }
+    ]
+  },
+  "renderGuide": {
+    "revision": "R01",
+    "environment": {
+      "background": "#22303c",
+      "floorColor": "#353b42",
+      "fogColor": "#22303c",
+      "fogDensity": 0.022
+    },
+    "output": {
+      "aspect": "16:9",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "flipHorizontalAtExport": false
+    },
+    "cameraEffects": {
+      "verticalBobHz": 2.2,
+      "verticalBobAmpM": 0.03
+    }
+  }
+}
